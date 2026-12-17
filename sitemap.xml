@@ -19,6 +19,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scorefex.com/b2b-products</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scorefex.com/privacy-policy</loc>
     <lastmod>2026-01-04</lastmod>
     <changefreq>yearly</changefreq>
